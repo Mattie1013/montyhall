@@ -1,0 +1,11 @@
+Package: montyhall
+Title: Simulation of the Monty Hall Problem
+Version: 0.0.1
+Authors@R: person("Sarah", "Marsura", email = "sarahmarsura@asu.edu", role = c("aut", "cre"))
+
+Description: Provides functions to simulate the Monty Hall problem and compare
+    stay versus switch strategies using repeated simulations.
+License: MIT
+Encoding: UTF-8
+LazyData: true
+
